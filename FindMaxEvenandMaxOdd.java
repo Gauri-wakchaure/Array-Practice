@@ -16,10 +16,8 @@ public class FindMaxEvenandMaxOdd{
             maxOdd =  Array[j];
             
         }
-       }
-    
+       }  
        System.out.println(maxEven);
-       System.out.println(maxOdd);
-            
+       System.out.println(maxOdd);           
    }
 }
