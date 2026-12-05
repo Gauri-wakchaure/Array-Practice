@@ -1,6 +1,6 @@
 public class MoveZeroestoEnd{
     public static void main(String[] args) {
-        int Array[] = {1, 0, 1, 0, 2, 3, 0, 4};
+        int Array[] = {1, 0, 1, 0, 0, 2, 0, 3, 0, 4};
         int first = 0;
         int next = Array.length-1;
         int temp = 0;
