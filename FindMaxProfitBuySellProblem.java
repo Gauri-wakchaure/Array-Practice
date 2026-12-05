@@ -1,6 +1,6 @@
 public class FindMaxProfitBuySellProblem{
     public static void main(String args[]){
-        int Array[] = {7,1,5,3,6,4};
+        int Array[] = {7,1,5,3,6,7,4};
         int minBuyingPrice = Array[0];
         int maxProfit = 0;
         int profit = 0;
