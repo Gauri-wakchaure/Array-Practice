@@ -1,7 +1,7 @@
 public class FindMajorityElement{
     public static void main(String[] args) {
-        int Array[] = {1, 1, 2, 3, 4, 1, 2, 6, 1, 2, 3};
-        int majorityElement = 0;
+        int Array[] = {1, 1, 2, 3, 4, 1, 2, 1, 1};
+        int majorityElement = -1;
 
         for(int i = 0; i < Array.length; i++){
             int count = 0;
@@ -16,6 +16,10 @@ public class FindMajorityElement{
                 break;
             }    
         }
-        System.out.println("Majority Element is : " + majorityElement);
+        if(majorityElement != -1){
+            System.out.println("Majority Element is : " + majorityElement);
+        }else {
+            System.out.println("No Majority Elemnet");
+        }
     }
 }
