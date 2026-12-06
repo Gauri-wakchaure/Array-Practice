@@ -1,7 +1,7 @@
 public class FindMaxEvenandMaxOdd{
    public static void main(String[] args) {
        
-       int Array[] = {12, 23, 45, 35, 34, 100, 78, 97, 91, 27};
+       int Array[] = {12, 23, 45, 35, 34, 78, 97, 91, 27};
        int maxEven = 0;
        int maxOdd = 0;
 
