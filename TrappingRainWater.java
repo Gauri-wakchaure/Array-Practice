@@ -1,6 +1,6 @@
 public class TrappingRainWater{
     public static void main(String[] args) {
-        int Array[] = {4, 2, 0, 3, 2, 5};
+        int Array[] = {4, 2, 0, 3, 2, 5, 4, 3, 2};
         int totalWater = 0;
 
         for(int i = 0; i < Array.length; i++){
