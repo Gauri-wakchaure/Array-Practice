@@ -17,9 +17,9 @@ public class FindMajorityElement{
             }    
         }
         if(majorityElement != -1){
-            System.out.println("Majority Element is : " + majorityElement);
+            System.out.println("Majority Element in the array is : " + majorityElement);
         }else {
-            System.out.println("No Majority Elemnet");
+            System.out.println("No Majority Elemnet is found in Array");
         }
     }
 }
