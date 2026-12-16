@@ -1,6 +1,6 @@
 public class FindDuplicates{
     public static void main(String[] args) {
-        int Array[] = {2, 3, 4, 4, 5, 5, 6, 8, 9, 9};
+        int Array[] = {1, 1, 2, 3, 4, 4, 5, 5, 6, 8, 9, 9};
         int count = 0;
 
         for(int i = 0; i < Array.length; i++){
